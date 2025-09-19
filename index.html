@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portafolio </title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#hero">
+  <svg width="50" height="50" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <!-- Gradiente animado -->
+    <defs>
+      <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#4dd0e1">
+          <animate attributeName="stop-color" values="#4dd0e1;#26c6da;#4dd0e1" dur="3s" repeatCount="indefinite"/>
+        </stop>
+        <stop offset="100%" stop-color="#26c6da">
+          <animate attributeName="stop-color" values="#26c6da;#4dd0e1;#26c6da" dur="3s" repeatCount="indefinite"/>
+        </stop>
+      </linearGradient>
+    </defs>
+
+    <!-- Círculo exterior con gradiente -->
+    <circle cx="50" cy="50" r="48" fill="url(#grad1)" stroke="#26c6da" stroke-width="2"/>
+
+    <!-- Monograma -->
+    <text x="50%" y="50%" text-anchor="middle" fill="#fff" font-size="35px" font-family="Lucida Calligraphy" dy=".3em" class="logo-text">SG</text>
+
+    <!-- Detalle tipo flor -->
+    <circle cx="75" cy="25" r="5" fill="#80deea" opacity="0.7" class="flower"/>
+    <circle cx="78" cy="28" r="3" fill="#ffffff" opacity="0.5" class="flower"/>
+  </svg>
+</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="navMenu" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item "><a class="nav-link" href="#hero">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#educacion">Educación</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <header id="hero" class="d-flex align-items-center text-center">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <img src="img/yo2.jpg" alt="Perfil" class="profile-img mb-3 animate__animated animate__fadeInDown">
+          <h1 class="display-5 fw-bold animate__animated animate__fadeInDown">Hola, soy <span class="nombre">Salomé González Moncada</span></h1>
+          <a href="#portfolio" class="btn btn-primary btn-lg me-2">Ver proyectos</a>
+          <a href="#contact" class="btn btn-outline-primary btn-lg">Contáctame</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <section id="about" class="py-6">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-5 text-center" data-aos="fade-right">
+          <img src="img/yo.jpg" alt="Mi foto" class="img-fluid rounded shadow-lg">
+        </div>
+        <div class="col-lg-7" data-aos="fade-left">
+          <center><h3>Sobre mí</h3></center>
+          <p>¡Hola! Soy Salomé González, apasionada por el desarrollo web y el diseño de páginas web. Me encanta aprender nuevas tecnologías y transformar ideas en proyectos visualmente atractivos y funcionales.
+.</p>
+          <div class="skill mb-3">
+            <center><h3>Conocimientos</h3></center>
+            <div class="d-flex justify-content-between">
+            <span>HTML/CSS</span><span>65%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" role="progressbar" style="width: 0%" data-progress="65"></div>
+            </div>
+          </div>
+          <div class="skill mb-3">
+            <div class="d-flex justify-content-between">
+              <span>JavaScript</span><span>40%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" role="progressbar" style="width: 0%" data-progress="40"></div>
+            </div>
+          </div>
+          <div class="skill mb-3">
+            <div class="d-flex justify-content-between">
+              <span>PHP / MySQL</span><span>60%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" role="progressbar" style="width: 0%" data-progress="60"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="educacion" class="py-6 bg-light">
+  <div class="container">
+
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h3>Educación Y Cursos</h3>
+      <p class="text-muted">Mi formación académica y cursos que he realizado.</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-4" data-aos="zoom-in">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body text-center">
+            <i class="fa-solid fa-graduation-cap fa-2x text-primary mb-3"></i>
+            <h5 class="card-title">Noveno grado</h5>
+            <p class="card-text text-muted">Completé mi educación básica hasta noveno grado.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body text-center">
+            <i class="fa-solid fa-school fa-2x text-primary mb-3"></i>
+            <h5 class="card-title">Actualmente grado 11</h5>
+            <p class="card-text text-muted">Cursando grado once, profundizando mis conocimientos y habilidades.</p>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body text-center">
+            <i class="fa-solid fa-laptop-code fa-2x text-primary mb-3"></i>
+            <h5 class="card-title">Media técnica - ITTAP</h5>
+            <p class="card-text text-muted">Actualmente cursando media técnica en informática en  el ITAPP (Instituto Técnico Aurelio Patiño Patiño).</p>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body text-center">
+            <i class="fa-solid fa-chalkboard-teacher fa-2x text-primary mb-3"></i>
+            <h5 class="card-title">SENA</h5>
+            <p class="card-text text-muted">Estoy realizando actualmente una técnica de formación complementaria en SENA(Programación y desarrollo de software).</p>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="400">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body text-center">
+            <i class="fa-solid fa-comment fa-2x text-primary mb-3"></i>
+            <h5 class="card-title">Curso de Comunicación</h5>
+            <p class="card-text text-muted">Aprendí técnicas de expresión, redacción y presentación.</p>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="500">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body text-center">
+            <i class="fa-brands fa-python fa-2x text-primary mb-3"></i>
+            <h5 class="card-title">Curso de Python</h5>
+            <p class="card-text text-muted">Introducción a la programación y lógica con Python.</p>
+          </div>
+        </div>
+      </div>
+
+      <center>
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="600">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body text-center">
+            <i class="fa-solid fa-code fa-2x text-primary mb-3"></i>
+            <h5 class="card-title">Desarrollo Web Básico</h5>
+            <p class="card-text text-muted">HTML, CSS y diseño simple de páginas web.</p>
+          </div>
+        </div>
+      </div></center>
+
+    </div>
+  </div>
+</section>
+
+
+  <section id="habilidades" class="py-6 bg-light">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h3>Habilidades</h3>
+      <p class="text-muted">Técnicas y blandas que he desarrollado</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-6" data-aos="fade-right">
+        <center><h4 class="mb-3">Habilidades Técnicas</h4></center>
+
+        <div class="skill mb-3">
+          <div class="d-flex justify-content-between">
+            <span>HTML/CSS</span><span>75%</span>
+          </div>
+          <div class="progress">
+            <div class="progress-bar" role="progressbar" style="width: 75%;"></div>
+          </div>
+        </div>
+
+        <div class="skill mb-3">
+          <div class="d-flex justify-content-between">
+            <span>JavaScript</span><span>40%</span>
+          </div>
+          <div class="progress">
+            <div class="progress-bar" role="progressbar" style="width: 40%;"></div>
+          </div>
+        </div>
+
+        <div class="skill mb-3">
+          <div class="d-flex justify-content-between">
+            <span>PHP / MySQL</span><span>60%</span>
+          </div>
+          <div class="progress">
+            <div class="progress-bar" role="progressbar" style="width: 60%;"></div>
+          </div>
+        </div>
+
+        <div class="skill mb-3">
+          <div class="d-flex justify-content-between">
+            <span>Python</span><span>50%</span>
+          </div>
+          <div class="progress">
+            <div class="progress-bar" role="progressbar" style="width: 50%;"></div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-6" data-aos="fade-left">
+        <center><h4 class="mb-3">Habilidades Blandas</h4></center>
+
+        <div class="skill mb-3">
+          <div class="d-flex justify-content-between">
+            <span>Comunicación</span><span>80%</span>
+          </div>
+          <div class="progress">
+            <div class="progress-bar" role="progressbar" style="width: 80%;"></div>
+          </div>
+        </div>
+
+        <div class="skill mb-3">
+          <div class="d-flex justify-content-between">
+            <span>Trabajo en equipo</span><span>70%</span>
+          </div>
+          <div class="progress">
+            <div class="progress-bar" role="progressbar" style="width: 70%;"></div>
+          </div>
+        </div>
+
+        <div class="skill mb-3">
+          <div class="d-flex justify-content-between">
+            <span>Creatividad</span><span>85%</span>
+          </div>
+          <div class="progress">
+            <div class="progress-bar" role="progressbar" style="width: 85%;"></div>
+          </div>
+        </div>
+
+        <div class="skill mb-3">
+          <div class="d-flex justify-content-between">
+            <span>Resolución de problemas</span><span>75%</span>
+          </div>
+          <div class="progress">
+            <div class="progress-bar" role="progressbar" style="width: 75%;"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="proyectos" class="py-6 bg-light">
+  <div class="container">
+    <div class="text-center mb-4" data-aos="fade-up">
+      <h3>Proyectos</h3>
+      <p class="text-muted">Algunos de mis trabajos recientes</p>
+    </div>
+    <div class="row g-4 portfolio-grid" data-aos="fade-up" data-aos-delay="100">
+      
+      <div class="col-sm-6 col-md-4 grid-item web">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="img/python.webp" class="card-img-top" alt="Curso de Python">
+          <div class="card-body">
+            <h5 class="card-title">Curso de Python</h5>
+            <p class="card-text text-muted">Finalización del curso de Python con proyectos prácticos.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 grid-item web">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="img/compras.jpg" class="card-img-top" alt="Registro de Compras y Productos">
+          <div class="card-body">
+            <h5 class="card-title">Registro de Compras y Productos</h5>
+            <p class="card-text text-muted">Sistema simple para registrar compras y productos usando PHP y MySQL.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 grid-item web">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="img/paginasweb.jpg" class="card-img-top" alt="Páginas Web Simples">
+          <div class="card-body">
+            <h5 class="card-title">Páginas Web Simples</h5>
+            <p class="card-text text-muted">Varias páginas web estáticas para prácticas y proyectos personales.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 grid-item web d-flex justify-content-center">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="img/alfabetización.jpg" class="card-img-top" alt="Página de Alfabetización">
+          <div class="card-body">
+            <h5 class="card-title">Página de Alfabetización</h5>
+            <p class="card-text text-muted">Página web creada para el proyecto de alfabetización del colegio.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="hobbies" class="py-6 bg-light">
+  <div class="container">
+    <div class="text-center mb-4" data-aos="fade-up">
+      <h3>Hobbies</h3>
+      <p class="text-muted">Lo que me apasiona en mi tiempo libre</p>
+    </div>
+    <div class="row g-4" data-aos="fade-up" data-aos-delay="100">
+      <div class="col-md-3 col-sm-6 text-center">
+        <i class="fa-solid fa-music fa-2x text-primary mb-2"></i>
+        <h5>Tocar el Saxofón</h5>
+      </div>
+      <div class="col-md-3 col-sm-6 text-center">
+        <i class="fa-solid fa-book fa-2x text-primary mb-2"></i>
+        <h5>Leer</h5>
+      </div>
+      <div class="col-md-3 col-sm-6 text-center">
+        <i class="fa-solid fa-magnifying-glass fa-2x text-primary mb-2"></i>
+        <h5>Buscar temas de interés</h5>
+      </div>
+      <div class="col-md-3 col-sm-6 text-center">
+        <i class="fa-solid fa-cookie-bite fa-2x text-primary mb-2"></i>
+        <h5>Hacer postres</h5>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <section id="contact" class="py-6">
+    <div class="container">
+      <div class="text-center mb-4" data-aos="fade-up">
+        <h3>Contacto</h3>
+        <p class="text-muted">¿Tienes un proyecto? Hablemos.</p>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
+          <form id="contactForm" class="row g-3 needs-validation" novalidate>
+            <div class="col-md-6">
+              <input type="text" class="form-control" id="name" placeholder="Tu nombre" required>
+              <div class="invalid-feedback">Por favor ingresa tu nombre.</div>
+            </div>
+            <div class="col-md-6">
+              <input type="email" class="form-control" id="email" placeholder="Tu correo" required>
+              <div class="invalid-feedback">Por favor ingresa un correo válido.</div>
+            </div>
+            <div class="col-12">
+              <input type="text" class="form-control" id="subject" placeholder="Asunto" required>
+            </div>
+            <div class="col-12">
+              <textarea class="form-control" id="message" rows="6" placeholder="Tu mensaje" required></textarea>
+            </div>
+            <div class="col-12 text-center">
+              <button class="btn btn-primary btn-lg" type="submit">Enviar mensaje</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="py-3 bg-dark text-white text-center">
+    <div class="container">
+      <small>© <span id="year"></span> Salomé — Portafolio</small>
+    </div>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.3/wow.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+
+</body>
+</html>

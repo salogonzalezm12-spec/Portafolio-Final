@@ -1,0 +1,407 @@
+/* ======================== */
+/* 0. Variables de Colores   */
+/* ======================== */
+:root {
+  --primary: #26c6da;        /* verde agua fuerte */
+  --primary-light: #4dd0e1;  /* verde agua claro */
+  --primary-lighter: #80deea;/* verde agua muy suave */
+  --text-dark: #0f3f3f;      /* texto oscuro */
+  --muted: #6c757d;           /* gris suave */
+  --bg: #f8f9fa;              /* fondo base */
+}
+
+/* ======================== */
+/* 1. Reset & Base          */
+/* ======================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  color: #222;
+  background: var(--bg);
+  padding-top: 72px; /* espacio para la navbar fija */
+  line-height: 1.6;
+}
+
+/* ======================== */
+/* 2. Navbar                */
+/* ======================== */
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+.navbar .nav-link {
+  color: #333;
+}
+.navbar .nav-link:hover {
+  color: var(--primary);
+}
+
+/* ======================== */
+/* 3. Hero / Encabezado     */
+/* ======================== */
+#hero {
+  /* Gradiente + imagen */
+  background-image: 
+    linear-gradient(135deg, rgba(182,246,255,0.7), rgba(232,251,254,0.7)),
+    url('../img/hermosa-ilustracion-patron-club-lectura_23-2149330102.jpg');
+  
+  /* Ajustes de posición */
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  /* Otros estilos */
+  color: #fff;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.3);
+  padding: 0 15px;
+}
+
+
+
+
+#hero h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.nombre {
+  color: var(--text-dark);
+}
+
+/* ======================== */
+/* 4. Imagen de Perfil      */
+/* ======================== */
+.profile-img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 5px solid rgba(255,255,255,0.2);
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/* ======================== */
+/* 5. Secciones / Titulos   */
+/* ======================== */
+section h3 {
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+section p.text-muted {
+  font-size: 1rem;
+  margin-bottom: 40px;
+  color: var(--muted);
+}
+
+/* ======================== */
+/* 6. Botones               */
+/* ======================== */
+.btn {
+  padding: 0.65rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary,
+.btn-contact { /* ahora Contactame tiene el mismo estilo */
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.btn-primary:hover,
+.btn-contact:hover {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.btn-outline-primary {
+  background-color: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-light);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+/* ======================== */
+/* 7. Barras de Progreso    */
+/* ======================== */
+.progress {
+  height: 10px;
+  background: #e9ecef;
+  border-radius: 8px;
+}
+
+.progress-bar {
+  background: var(--primary);
+  transition: width 1.4s ease;
+}
+
+/* ======================== */
+/* 8. Tarjetas / Iconos     */
+/* ======================== */
+.card {
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.card .fa-2x {
+  color: var(--primary);
+}
+
+/* ======================== */
+/* 9. Portafolio / Galería  */
+/* ======================== */
+.portfolio-grid .card {
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+.portfolio-grid img {
+  transition: transform 0.35s ease;
+}
+
+.portfolio-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* ======================== */
+/* 10. Testimonios          */
+/* ======================== */
+.testimonials-carousel .item {
+  padding: 15px;
+}
+
+.testimonials-carousel .card {
+  border-radius: 15px;
+  padding: 20px;
+}
+
+/* ======================== */
+/* 11. Formulario / Contacto */
+/* ======================== */
+#contact .form-control {
+  border-radius: 10px;
+  padding: 12px 15px;
+}
+
+#contact button {
+  border-radius: 50px;
+  padding: 12px 25px;
+}
+
+/* ======================== */
+/* 12. Footer               */
+/* ======================== */
+footer {
+  background: #101418;
+  color: #c9d1d9;
+  padding: 25px 0;
+  font-size: 0.9rem;
+}
+
+/* ======================== */
+/* 13. Contenedores / Layout */
+/* ======================== */
+.container {
+  max-width: 1140px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+section {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+/* ======================== */
+/* 14. Responsive           */
+/* ======================== */
+@media (max-width: 991px) {
+  #hero h1 {
+    font-size: 1.6rem;
+  }
+  .profile-img {
+    width: 90px;
+    height: 90px;
+  }
+  #about .col-lg-7 {
+    padding-left: 0;
+  }
+}
+
+/* Animación del logo al pasar el mouse */
+.navbar-brand svg {
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover svg {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.navbar-brand .logo-text {
+  transition: text-shadow 0.3s ease;
+}
+
+.navbar-brand:hover .logo-text {
+  text-shadow: 0 0 8px #fff, 0 0 12px #80deea;
+}
+
+.navbar-brand .flower {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.navbar-brand:hover .flower {
+  transform: translate(2px, -2px);
+  opacity: 1;
+}
+
+/* ======================== */
+/* Navbar estilo moderno con línea al pasar el mouse */
+/* ======================== */
+.navbar {
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #26c6da; /* verde agua */
+  display: flex;
+  align-items: center;
+}
+
+.navbar-brand svg {
+  margin-right: 8px;
+}
+
+/* Links de la navbar */
+.navbar-nav .nav-link {
+  color: #444;
+  font-weight: 500;
+  margin: 0 10px;
+  position: relative;
+  padding: 6px 0;
+  transition: color 0.3s ease;
+}
+
+/* Línea animada al hover */
+.navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #26c6da; /* línea verde agua */
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #26c6da; /* opcional: cambia color del texto al pasar el mouse */
+}
+
+/* Link activo */
+.navbar-nav .nav-link.active::after {
+  width: 100%;
+}
+
+/* Toggle móvil */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(38,198,218,0.8)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/ %3E%3C/svg%3E");
+}
+
+/* Responsive: centrado en móvil */
+@media (max-width: 991px) {
+  .navbar-nav {
+    text-align: center;
+    margin-top: 15px;
+  }
+
+  .navbar-nav .nav-link {
+    margin: 6px 0;
+  }
+}
+
+
+
+/* Responsive: cambiar color de links en menú colapsado */
+@media (max-width: 991px) {
+  .navbar .nav-link {
+    margin: 10px 0;
+    font-size: 1.1rem;
+  }
+}
+
+#about {
+  background: #f0f8ff; /* un azul muy suave, femenino y limpio */
+  border-radius: 15px;
+  padding: 60px 30px;
+}
+
+#about img {
+  border: 4px solid #4dd0e1;
+}
+
+#about h3 {
+  color: #26c6da;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+#proyectos .card-body h5 {
+  margin-top: 10px;
+  color: #26c6da; /* Verde agua, igual que tus hobbies */
+}
+
+#proyectos, #hobbies {
+  background: #fff0f5; /* lavanda muy suave */
+  border-radius: 15px;
+  padding: 60px 30px;
+}
+section h3 {
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  color: #26c6da;
+  font-family: 'Lucida Calligraphy', cursive;
+}
+
+#proyectos .card-body {
+  text-align: center;
+}
+
